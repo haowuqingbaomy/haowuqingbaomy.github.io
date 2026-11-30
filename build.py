@@ -55,6 +55,7 @@ page = f"""<!doctype html>
   <section>
 {cards}
   </section>
+  <a class="card" href="https://collshp.com/haowu.qingbao" target="_blank" rel="noopener" style="justify-content:center"><span class="txt" style="align-items:center"><b>🛍️ 在 Shopee App 里逛我们的橱窗</b><small>collshp.com/haowu.qingbao</small></span></a>
   <footer>通过链接购买我会拿到一点佣金，你的价钱不变 🙏<br>价钱以 Shopee 页面为准</footer>
 </main>
 </body>
